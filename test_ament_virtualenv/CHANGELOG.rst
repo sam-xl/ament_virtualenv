@@ -2,6 +2,10 @@
 Changelog for package test_ament_virtualenv
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.6.0-samxl-0 (2026-12-16)
+--------------------------
+* added tests using ``ament_virtualenv_pytest``
+
 0.0.5 (2020-01-10)
 ------------------
 * fixed various bugs identified by CI
