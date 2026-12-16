@@ -2,8 +2,8 @@
 Changelog for package ament_virtualenv
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.6.0-samxl-0 (2026-12-16)
+--------------------------
 * Add ``AmentVirtualenvDevelop`` command and explain how to use provided build commands.
 
 0.6.0 (2026-06-18)
